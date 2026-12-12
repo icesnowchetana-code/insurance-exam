@@ -2,6 +2,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>人身保險業務員資格測驗 應考練習</title>
 <style>
 :root{
@@ -29,12 +30,12 @@ body{
 }
 .app{max-width:720px;margin:0 auto;padding:28px 20px 60px;}
 h1,h2,h3{font-family:"Noto Serif TC","Songti TC","PMingLiU",serif;font-weight:700;margin:0;}
-.eyebrow{font-size:12px;letter-spacing:.12em;color:var(--gold);font-weight:700;text-transform:uppercase;margin-bottom:6px;}
+.eyebrow{font-size:15px;letter-spacing:.12em;color:var(--gold);font-weight:700;text-transform:uppercase;margin-bottom:6px;}
 .stat-num{font-family:"SF Mono","Consolas","Menlo",monospace;}
 .card{background:var(--paper-raised);border:1px solid var(--line);border-radius:6px;padding:18px 20px;margin-bottom:16px;}
 .btn{
   display:inline-block;border:1.5px solid var(--navy);background:var(--navy);color:#fff;
-  font-size:15px;font-weight:700;padding:11px 22px;border-radius:4px;cursor:pointer;
+  font-size:19px;font-weight:700;padding:11px 22px;border-radius:4px;cursor:pointer;
   font-family:inherit;text-align:center;
 }
 .btn:hover{background:var(--navy-dim);}
@@ -42,24 +43,24 @@ h1,h2,h3{font-family:"Noto Serif TC","Songti TC","PMingLiU",serif;font-weight:70
 .btn.secondary:hover{background:var(--gold-dim);}
 .btn:disabled{opacity:.4;cursor:not-allowed;}
 .btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;}
-.tag{display:inline-block;font-size:12px;padding:3px 9px;border-radius:3px;background:var(--gold-dim);color:#5C4521;font-weight:700;}
+.tag{display:inline-block;font-size:15px;padding:3px 9px;border-radius:3px;background:var(--gold-dim);color:#5C4521;font-weight:700;}
 .hidden{display:none !important;}
 .seal-badge{
   width:54px;height:54px;border-radius:50%;border:2.5px solid var(--seal);color:var(--seal);
-  display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;
+  display:flex;align-items:center;justify-content:center;font-weight:700;font-size:16px;
   transform:rotate(-8deg);flex-shrink:0;font-family:"Noto Serif TC",serif;
 }
 .seal-badge.pass{border-color:var(--jade);color:var(--jade);}
 .chapter-row{display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid var(--line);}
 .chapter-row:last-child{border-bottom:none;}
-.chapter-name{flex:0 0 150px;font-size:13px;color:var(--slate);}
+.chapter-name{flex:0 0 150px;font-size:16px;color:var(--slate);}
 .bar-track{flex:1;height:12px;background:var(--line);border-radius:6px;overflow:hidden;position:relative;}
 .bar-fill{height:100%;border-radius:6px;}
-.bar-val{flex:0 0 38px;text-align:right;font-size:13px;font-weight:700;}
+.bar-val{flex:0 0 38px;text-align:right;font-size:16px;font-weight:700;}
 .opt{
   display:block;width:100%;text-align:left;padding:13px 16px;margin-bottom:9px;
   border:1.5px solid var(--line);border-radius:5px;background:var(--paper-raised);
-  font-family:inherit;font-size:15px;color:var(--ink);cursor:pointer;
+  font-family:inherit;font-size:19px;color:var(--ink);cursor:pointer;
 }
 .opt:hover{border-color:var(--gold);}
 .opt.selected{border-color:var(--navy);background:#EFEAF5;}
@@ -67,19 +68,19 @@ h1,h2,h3{font-family:"Noto Serif TC","Songti TC","PMingLiU",serif;font-weight:70
 .opt.wrong{border-color:var(--seal);background:var(--seal-bg);}
 .opt.disabled-look{cursor:default;}
 .qmeta{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px;}
-.qid{font-size:12px;color:var(--slate);}
-.errtag{font-size:12px;color:var(--seal);font-weight:700;}
-.qtext{font-size:17px;margin-bottom:16px;white-space:pre-wrap;}
+.qid{font-size:15px;color:var(--slate);}
+.errtag{font-size:15px;color:var(--seal);font-weight:700;}
+.qtext{font-size:21px;margin-bottom:16px;white-space:pre-wrap;}
 .progressbar{height:4px;background:var(--line);border-radius:2px;overflow:hidden;margin-bottom:22px;}
 .progressfill{height:100%;background:var(--gold);}
-.exp-box{margin-top:14px;padding:13px 16px;background:#EFEAF5;border-left:3px solid var(--navy);border-radius:0 4px 4px 0;font-size:14px;color:#3a3650;}
-.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;font-size:13px;color:var(--slate);}
+.exp-box{margin-top:14px;padding:13px 16px;background:#EFEAF5;border-left:3px solid var(--navy);border-radius:0 4px 4px 0;font-size:18px;color:#3a3650;}
+.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;font-size:16px;color:var(--slate);}
 .checkbox-row{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--line);}
 .checkbox-row:last-child{border-bottom:none;}
 .timer{font-family:"SF Mono","Consolas",monospace;font-weight:700;}
 .timer.low{color:var(--seal);}
 .subj-tabs{display:flex;gap:8px;margin-bottom:18px;}
-.subj-tab{flex:1;padding:9px 6px;border:1.5px solid var(--line);background:var(--paper-raised);border-radius:5px;font-family:inherit;font-size:14px;font-weight:700;color:var(--slate);cursor:pointer;}
+.subj-tab{flex:1;padding:9px 6px;border:1.5px solid var(--line);background:var(--paper-raised);border-radius:5px;font-family:inherit;font-size:18px;font-weight:700;color:var(--slate);cursor:pointer;}
 .subj-tab.active{border-color:var(--navy);background:var(--navy);color:#fff;}
 </style>
 </head>
@@ -211,14 +212,14 @@ function renderHome(){
   return ''+
   subjectTabs()+
   '<div class="eyebrow">人身保險業務員資格測驗 · '+subj.subject+'</div>'+
-  '<h1 style="font-size:26px;margin-bottom:4px;">應考練習　風險評估</h1>'+
-  '<p style="color:var(--slate);font-size:14px;margin-top:6px;margin-bottom:20px;">題庫 '+allQuestionsOf(subj).length+' 題　·　官方考試 '+subj.officialQuestions+' 題 / '+subj.officialMinutes+' 分鐘　·　合格標準：本科至少 60 分</p>'+
+  '<h1 style="font-size:32px;margin-bottom:4px;">應考練習　風險評估</h1>'+
+  '<p style="color:var(--slate);font-size:18px;margin-top:6px;margin-bottom:20px;">題庫 '+allQuestionsOf(subj).length+' 題　·　官方考試 '+subj.officialQuestions+' 題 / '+subj.officialMinutes+' 分鐘　·　合格標準：本科至少 60 分</p>'+
   '<div class="card">'+
-    '<h3 style="font-size:15px;margin-bottom:12px;color:var(--navy);">個人風險評估表'+(anyData?'':'　<span style="font-size:12px;color:var(--slate);font-weight:400;">(尚無作答紀錄，目前顯示官方平均錯誤率)</span>')+'</h3>'+
+    '<h3 style="font-size:19px;margin-bottom:12px;color:var(--navy);">個人風險評估表'+(anyData?'':'　<span style="font-size:15px;color:var(--slate);font-weight:400;">(尚無作答紀錄，目前顯示官方平均錯誤率)</span>')+'</h3>'+
     rows+
   '</div>'+
   '<div class="card">'+
-    '<h3 style="font-size:15px;margin-bottom:10px;color:var(--navy);">選擇練習模式</h3>'+
+    '<h3 style="font-size:19px;margin-bottom:10px;color:var(--navy);">選擇練習模式</h3>'+
     '<div class="btn-row" style="flex-direction:column;align-items:stretch;">'+
       '<button class="btn" data-action="goFree">自由練習　選章節作答</button>'+
       '<button class="btn secondary" data-action="goWeak">弱點複習　依錯誤率加權出題</button>'+
@@ -239,8 +240,8 @@ function renderSetupFree(){
   '<h2 style="margin-bottom:14px;">選擇要練習的章節</h2>'+
   '<div class="card">'+rows+'</div>'+
   '<div class="card">'+
-    '<label style="font-size:14px;color:var(--slate);">本次練習題數</label><br>'+
-    '<select id="freeCountSel" style="margin-top:8px;padding:8px;font-size:14px;border:1px solid var(--line);border-radius:4px;">'+
+    '<label style="font-size:18px;color:var(--slate);">本次練習題數</label><br>'+
+    '<select id="freeCountSel" style="margin-top:8px;padding:8px;font-size:18px;border:1px solid var(--line);border-radius:4px;">'+
       [10,20,30,50,'all'].map(function(n){
         var label = n==='all' ? '全部（已選章節）' : n+' 題';
         var sel = (state.freeCount===n) ? 'selected':'';
@@ -261,9 +262,9 @@ function renderSetupMock(){
   '<div class="eyebrow">'+subj.subject+' · 模擬考</div>'+
   '<h2 style="margin-bottom:14px;">設定模擬考規模</h2>'+
   '<div class="card">'+
-    '<p style="font-size:14px;color:var(--slate);margin-top:0;">官方正式考試為 '+subj.officialQuestions+' 題、'+subj.officialMinutes+' 分鐘。題庫共 '+allQuestionsOf(subj).length+' 題，可從中隨機抽題，計時將依比例換算。</p>'+
-    '<label style="font-size:14px;">題數</label><br>'+
-    '<select id="mockCountSel" style="margin-top:8px;padding:8px;font-size:14px;border:1px solid var(--line);border-radius:4px;">'+
+    '<p style="font-size:18px;color:var(--slate);margin-top:0;">官方正式考試為 '+subj.officialQuestions+' 題、'+subj.officialMinutes+' 分鐘。題庫共 '+allQuestionsOf(subj).length+' 題，可從中隨機抽題，計時將依比例換算。</p>'+
+    '<label style="font-size:18px;">題數</label><br>'+
+    '<select id="mockCountSel" style="margin-top:8px;padding:8px;font-size:18px;border:1px solid var(--line);border-radius:4px;">'+
       [25,50,75,Math.min(100, allQuestionsOf(subj).length)].map(function(n){
         var sel=(state.mockCount===n)?'selected':'';
         return '<option value="'+n+'" '+sel+'>'+n+' 題</option>';
@@ -333,11 +334,11 @@ function renderSummary(){
   '<div class="card" style="display:flex;align-items:center;gap:18px;">'+
     '<div class="seal-badge'+(pass?' pass':'')+'">'+(pass?'通過':'再加油')+'</div>'+
     '<div>'+
-      '<div style="font-size:30px;font-weight:700;" class="stat-num">'+pct+'<span style="font-size:16px;color:var(--slate);">分（換算100分制）</span></div>'+
-      '<div style="color:var(--slate);font-size:14px;">共作答 '+total+' 題　答對 '+state.correctCount+' 題　答錯 '+state.wrongCount+' 題</div>'+
+      '<div style="font-size:38px;font-weight:700;" class="stat-num">'+pct+'<span style="font-size:20px;color:var(--slate);">分（換算100分制）</span></div>'+
+      '<div style="color:var(--slate);font-size:18px;">共作答 '+total+' 題　答對 '+state.correctCount+' 題　答錯 '+state.wrongCount+' 題</div>'+
     '</div>'+
   '</div>'+
-  '<p style="font-size:13px;color:var(--slate);">官方合格標準為本科至少60分（且兩科總分達140分），此處換算僅供參考。</p>'+
+  '<p style="font-size:16px;color:var(--slate);">官方合格標準為本科至少60分（且兩科總分達140分），此處換算僅供參考。</p>'+
   '<div class="btn-row">'+
     '<button class="btn" data-action="goWeak">繼續弱點複習</button>'+
     '<button class="btn secondary" data-action="backHome">回首頁看風險評估</button>'+
